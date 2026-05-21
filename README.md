@@ -1,16 +1,29 @@
-## Hi there 👋
+Дмитрий Соколов
 
-<!--
-**SOKOLOVD26JAVA/SOKOLOVD26JAVA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer
 
-Here are some ideas to get you started:
+## Tech Stack
+- Java 17
+- Spring Boot
+- PostgreSQL
+- Hibernate / JPA
+- REST API
+- Docker
+- Maven
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+Backend-разработчик с техническим образованием и практическим опытом разработки REST-сервисов на Java и Spring Boot.
+
+Окончил МТУСИ по специальности 11.03.02 «Инфокоммуникационные технологии и системы связи» и курс «Java Backend Developer» в Яндекс Практикуме (Оба обучения завершились 04.2026).
+
+В настоящее время работаю в сфере гражданской авиации, занимаюсь наземным обслуживанием воздушных судов в условиях высокой ответственности и строгих регламентов безопасности.
+
+Интересуюсь backend-разработкой, проектированием серверных приложений и развитием в экосистеме Java.
+
+## Main Projects
+### ShareIt
+REST-сервис для аренды и обмена вещами между пользователями с системой бронирования и подтверждения владельцем.
+
+### Explore With Me
+Backend-платформа для публикации мероприятий, подачи заявок на участие и управления доступом пользователей.
